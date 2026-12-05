@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14271f">
+  <meta name="description" content="MARLENTIS membantu warung, toko, dan reseller mendapatkan produk snack dari berbagai merek melalui satu mitra perdagangan dan distribusi.">
+  <title>MARLENTIS — Multi-Brand Snack Distribution</title>
+  <style>
+    :root{--ink:#17251f;--muted:#68756e;--paper:#f5f5ef;--green:#19372b;--lime:#d8e7a5;--line:#dfe4da;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    header{height:78px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:#f5f5efeb;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+    .nav{display:flex;align-items:center;justify-content:space-between}.brand{font-size:21px;font-weight:850;letter-spacing:.19em}.brand small{display:block;font-size:9px;letter-spacing:.22em;color:var(--muted);font-weight:650;margin-top:4px}.links{display:flex;gap:28px;font-size:13px;color:#4f5d55}.nav-cta,.btn{background:var(--green);color:white;padding:13px 19px;border-radius:4px;font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+    .hero{padding:90px 0 78px;background:var(--green);color:white;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid #ffffff22;border-radius:50%;right:-140px;top:-220px;box-shadow:0 0 0 65px #ffffff08,0 0 0 130px #ffffff06}
+    .eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#b9cba9;font-weight:700}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(48px,7vw,82px);line-height:1.02;letter-spacing:-.045em;max-width:760px;margin:24px 0}.hero h1 em{color:var(--lime);font-weight:400}.hero p{font-size:17px;line-height:1.75;color:#d3ddd5;max-width:590px}.hero-actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}.btn-light{background:var(--lime);color:var(--green)}.btn-outline{border:1px solid #ffffff55;color:white;padding:13px 19px;border-radius:4px;font-size:13px;font-weight:700}
+    .trustline{padding:18px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#637068;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    section{padding:78px 0}.section-head{display:flex;justify-content:space-between;gap:35px;align-items:end;margin-bottom:35px}.kicker{color:#71806f;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:750}.section-head h2{font:500 clamp(34px,4vw,49px)/1.12 Georgia,serif;letter-spacing:-.035em;max-width:580px;margin:13px 0 0}.section-head p{color:var(--muted);max-width:360px;line-height:1.7;font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{background:white;border:1px solid var(--line);padding:27px;min-height:205px}.num{font:italic 25px Georgia;color:#9ba98d}.tile h3{font:500 23px Georgia;margin:27px 0 10px}.tile p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+    .band{background:#e9ede3}.band-inner{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.band h2{font:500 clamp(36px,4vw,52px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:14px 0}.band p{color:#5e6c63;line-height:1.8;font-size:14px}.steps{display:grid;gap:18px}.step{display:grid;grid-template-columns:36px 1fr;gap:14px;border-bottom:1px solid #cfd8cb;padding-bottom:17px}.step b{font:italic 21px Georgia;color:#7a8b75}.step strong{font-size:14px}.step span{display:block;color:var(--muted);font-size:12px;line-height:1.6;margin-top:5px}
+    .form-section{background:#fff}.form-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:75px}.form-layout h2{font:500 clamp(37px,4vw,52px)/1.1 Georgia,serif;margin:15px 0}.form-layout p{color:var(--muted);font-size:14px;line-height:1.8}.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:750;color:#526158}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:#fbfcf9;padding:13px 12px;border-radius:3px;font:inherit;font-size:13px;color:var(--ink)}.field textarea{min-height:100px;resize:vertical}.form button{border:0;cursor:pointer}.status{grid-column:1/-1;font-size:13px;color:#536d58;min-height:20px}
+    footer{background:#14271f;color:white;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot small{color:#aebbb1;font-size:11px}.foot .brand small{color:#aebbb1}
+    @media(max-width:760px){.links{display:none}.hero{padding:70px 0}.section-head,.band-inner,.form-layout{display:block}.section-head p{margin-top:16px}.grid{grid-template-columns:1fr}.band-inner .steps{margin-top:35px}.form-layout>div+div{margin-top:28px}.form{grid-template-columns:1fr}.field.full{grid-column:auto}.trustline{font-size:9px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">MARLENTIS<small>TRADE · SOURCE · DISTRIBUTE</small></a><nav class="links"><a href="#model">Our model</a><a href="#network">Who we serve</a><a href="#contact">Partnership</a></nav><a class="nav-cta" href="#contact">Become a partner ↗</a></div></header>
+<main>
+  <section class="hero"><div class="wrap"><div class="eyebrow">A multi-brand snack distribution partner</div><h1>Good products.<br><em>Wider reach.</em><br>One trusted partner.</h1><p>MARLENTIS connects snack producers and established brands with the retailers, stores, and resellers that keep local commerce moving.</p><div class="hero-actions"><a class="btn btn-light" href="#contact">Start a conversation ↗</a><a class="btn-outline" href="#model">Explore our model</a></div></div></section>
+  <div class="wrap trustline"><span>Multi-brand sourcing</span><span>Wholesale partnerships</span><span>Retail replenishment</span><span>Built for growing trade</span></div>
+  <section id="model"><div class="wrap"><div class="section-head"><div><div class="kicker">What we do</div><h2>Connecting products to the places people shop.</h2></div><p>We bring multiple snack brands into one practical sourcing and distribution relationship—designed around clear communication and dependable supply.</p></div><div class="grid"><article class="tile"><div class="num">01</div><h3>Source</h3><p>Work with producers and brand owners to identify products, commercial terms, and supply capacity.</p></article><article class="tile"><div class="num">02</div><h3>Trade</h3><p>Build a relevant multi-brand assortment for retailers and resellers, with transparent wholesale discussions.</p></article><article class="tile"><div class="num">03</div><h3>Distribute</h3><p>Coordinate availability, ordering, and replenishment as the network and operating footprint grow.</p></article></div></div></section>
+  <section class="band" id="network"><div class="wrap band-inner"><div><div class="kicker">Our network</div><h2>Made for the people behind everyday retail.</h2><p>From neighborhood stores to growing reseller networks, MARLENTIS is building a practical route between quality snack products and the businesses that serve their communities.</p></div><div class="steps"><div class="step"><b>01</b><div><strong>Warung & grocery stores</strong><span>Explore a practical source for a varied snack assortment.</span></div></div><div class="step"><b>02</b><div><strong>Retailers & snack shops</strong><span>Discuss wholesale options across relevant product categories.</span></div></div><div class="step"><b>03</b><div><strong>Resellers & wholesalers</strong><span>Build a repeatable supply relationship as demand develops.</span></div></div><div class="step"><b>04</b><div><strong>Producers & brand owners</strong><span>Discuss market access, wholesale supply, and distribution opportunities.</span></div></div></div></div></section>
+  <section class="form-section" id="contact"><div class="wrap form-layout"><div><div class="kicker">Let's work together</div><h2>Start with a conversation.</h2><p>Tell us whether you are looking to source products for your business or explore a supply and distribution partnership. Our team will review your enquiry.</p><p><strong>MARLENTIS</strong><br>Operating company under ELSTWICK GROUP</p></div><form class="form" id="inquiry-form">
+    <div class="field"><label for="inquiryType">I am a</label><select id="inquiryType" name="inquiryType" required><option value="buyer">Retailer / buyer / reseller</option><option value="supplier">Producer / brand owner / supplier</option></select></div>
+    <div class="field"><label for="contactName">Contact name *</label><input id="contactName" name="contactName" autocomplete="name" required maxlength="100" placeholder="Your name"></div>
+    <div class="field"><label for="businessName">Business name *</label><input id="businessName" name="businessName" required maxlength="140" placeholder="Store or company name"></div>
+    <div class="field"><label for="phone">WhatsApp number *</label><input id="phone" name="phone" required maxlength="30" placeholder="+62"></div>
+    <div class="field"><label for="city">City / regency *</label><input id="city" name="city" required maxlength="100" placeholder="e.g. Surakarta"></div>
+    <div class="field"><label for="businessType">Business type</label><select id="businessType" name="businessType"><option value="">Select one</option><option>Warung / kelontong</option><option>Grocery / retailer</option><option>Snack shop</option><option>Reseller</option><option>Wholesaler</option><option>Producer / manufacturer</option><option>Brand owner</option><option>Other</option></select></div>
+    <div class="field"><label for="productCategories">Product categories</label><input id="productCategories" name="productCategories" maxlength="300" placeholder="Chips, biscuits, confectionery..."></div>
+    <div class="field"><label for="monthlyVolume">Estimated monthly volume</label><input id="monthlyVolume" name="monthlyVolume" maxlength="80" placeholder="Optional"></div>
+    <div class="field full"><label for="message">How can we work together?</label><textarea id="message" name="message" maxlength="1200" placeholder="Share a little about your needs..."></textarea></div>
+    <div class="field full"><button class="btn" type="submit">Send enquiry ↗</button></div><div class="status" id="form-status" role="status" aria-live="polite"></div>
+  </form></div></section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#">MARLENTIS<small>TRADE · SOURCE · DISTRIBUTE</small></a><small>© <span id="year"></span> MARLENTIS. An operating company under ELSTWICK GROUP.</small></div></footer>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  const form = document.getElementById("inquiry-form");
+  const status = document.getElementById("form-status");
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const button = form.querySelector("button[type=submit]");
+    button.disabled = true; button.textContent = "Sending...";
+    status.textContent = "";
+    const payload = Object.fromEntries(new FormData(form).entries());
+    try {
+      const response = await fetch("/api/inquiries", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload) });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error || "Unable to send enquiry.");
+      status.textContent = result.message;
+      form.reset();
+    } catch (error) {
+      status.textContent = error.message || "Connection issue. Please try again later.";
+    } finally {
+      button.disabled = false; button.textContent = "Send enquiry ↗";
+    }
+  });
+</script>
+</body>
+</html>
