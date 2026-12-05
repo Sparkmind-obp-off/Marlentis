@@ -4,7 +4,7 @@
 
 - Brand: MARLENTIS
 - Parent: ELSTWICK GROUP
-- Domain reported by owner: marlентis.biz.id (confirm exact registrar spelling before production DNS configuration)
+- Domain reported by owner as purchased: marlentis.biz.id (DNS ownership and configuration still require verification)
 - Business: multi-brand snack trading and distribution
 - Initial market: Indonesia
 
