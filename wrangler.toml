@@ -10,5 +10,5 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "marlentis-db"
-database_id = "REPLACE_AFTER_APPROVED_D1_CREATION"
+database_id = "00000000-0000-0000-0000-000000000000" # Local-only placeholder; replace only after approved Cloudflare D1 creation.
 migrations_dir = "migrations"
