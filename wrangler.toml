@@ -1,0 +1,14 @@
+name = "marlentis"
+main = "src/index.js"
+compatibility_date = "2026-12-05"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "marlentis-db"
+database_id = "REPLACE_AFTER_APPROVED_D1_CREATION"
+migrations_dir = "migrations"
